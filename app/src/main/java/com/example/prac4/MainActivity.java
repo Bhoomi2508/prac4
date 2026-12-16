@@ -27,7 +27,7 @@ public class MainActivity extends AppCompatActivity {
 
         lw = findViewById(R.id.listview);
 
-        Cu adapter = new CustomAdapter(this, subjects, descriptions);
+        CustomAdapter adapter = new CustomAdapter(this, subjects, descriptions);
 
         lw.setAdapter(adapter);
     }
